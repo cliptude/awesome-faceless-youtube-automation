@@ -79,6 +79,7 @@ Check each file's license, and be careful with recognizable people, brands and l
 - [Epidemic Sound](https://www.epidemicsound.com/) - Subscription music cleared for YouTube.
 - [Artlist](https://artlist.io/) - Subscription music and sound effects.
 - [Freesound](https://freesound.org/) - Community sound effects under Creative Commons licenses.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - Separates a Producer song into vocal and backing tracks for a narration edit through a metered API.
 
 ## Editing and motion graphics
 
